@@ -1,4 +1,4 @@
-const CACHE="biblical-journey-essentials-v084",VERSION='0.8.4',ASSETS=["./index.html", "./styles-v084.css", "./study-content-v084.js", "./app-v084.js", "./founder-v084.js", "./startup-v084.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
+const CACHE="biblical-journey-essentials-v085",VERSION='0.8.5',ASSETS=["./index.html", "./styles-v085.css", "./study-content-v085.js", "./app-v085.js", "./founder-v085.js", "./devotional-content-v085.js", "./devotional-v085.js", "./startup-v085.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 const scope=new URL(self.registration.scope);const assetURLs=new Set(ASSETS.map(a=>new URL(a,scope).href));
 self.addEventListener('install',e=>e.waitUntil((async()=>{let c=await caches.open(CACHE);await c.addAll(ASSETS.map(a=>new Request(new URL(a,scope),{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
