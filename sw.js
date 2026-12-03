@@ -1,4 +1,4 @@
-const CACHE="biblical-journey-essentials-v0810",VERSION='0.8.10',ASSETS=["./index.html", "./styles-v0810.css", "./study-content-v0810.js", "./app-v0810.js", "./founder-v0810.js", "./devotional-content-v0810.js", "./devotional-v0810.js", "./startup-v0810.js", "./help-v0810.js", "./beginner-guide-v0810.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
+const CACHE="biblical-journey-essentials-v0811",VERSION='0.8.11',ASSETS=["./index.html", "./styles-v0811.css", "./study-content-v0811.js", "./app-v0811.js", "./founder-v0811.js", "./devotional-content-v0811.js", "./devotional-v0811.js", "./startup-v0811.js", "./flashcards-v0811.js", "./help-v0811.js", "./beginner-guide-v0811.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 const scope=new URL(self.registration.scope);const assetURLs=new Set(ASSETS.map(a=>new URL(a,scope).href));
 self.addEventListener('install',e=>e.waitUntil((async()=>{let c=await caches.open(CACHE);await c.addAll(ASSETS.map(a=>new Request(new URL(a,scope),{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
